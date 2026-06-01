@@ -14,7 +14,7 @@ API com login/cadastro via [better-auth](https://better-auth.com). Conecta ao ba
 cp .env.example .env   # edite os valores
 bun install
 bun run db:migrate     # cria as tabelas do better-auth no banco
-bun run dev            # http://localhost:3000
+bun run dev            # http://localhost:3333
 ```
 
 ## Variáveis de ambiente
@@ -24,7 +24,7 @@ bun run dev            # http://localhost:3000
 | `BETTER_AUTH_SECRET` | segredo p/ assinar sessões |
 | `BETTER_AUTH_URL` | base URL deste backend |
 | `FRONTEND_URL` | origem do frontend (CORS) |
-| `PORT` | porta da API (default 3000) |
+| `PORT` | porta da API (default 3333) |
 
 ## Rotas
 - `ALL  /api/auth/*` — better-auth (sign-in, sign-up, session, sign-out)
@@ -34,6 +34,6 @@ bun run dev            # http://localhost:3000
 ## Docker
 ```bash
 docker build -t teste-login-backend .
-docker run -p 3000:3000 --env-file .env teste-login-backend
+docker run -p 3333:3333 --env-file .env teste-login-backend
 ```
 O container roda `db:migrate` antes de subir o servidor.

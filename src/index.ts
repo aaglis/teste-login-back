@@ -18,6 +18,6 @@ const app = new Elysia()
   .get("/api/me", ({ request }) =>
     auth.api.getSession({ headers: request.headers }),
   )
-  .listen(Number(process.env.PORT ?? 3000));
+  .listen(Number(process.env.PORT ?? 3333));
 
 console.log(`Backend running on http://localhost:${app.server?.port}`);

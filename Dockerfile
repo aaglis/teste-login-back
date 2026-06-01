@@ -8,8 +8,8 @@ RUN bun install --frozen-lockfile || bun install
 # App source
 COPY . .
 
-ENV PORT=3000
-EXPOSE 3000
+ENV PORT=3333
+EXPOSE 3333
 
 # Run migrations on start, then boot the server.
 # (Migrations need DATABASE_URL set at runtime.)

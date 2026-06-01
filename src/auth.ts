@@ -11,7 +11,7 @@ export const auth = betterAuth({
   emailAndPassword: {
     enabled: true,
   },
-  baseURL: process.env.BETTER_AUTH_URL ?? "http://localhost:3000",
+  baseURL: process.env.BETTER_AUTH_URL ?? "http://localhost:3333",
   secret: process.env.BETTER_AUTH_SECRET,
   // Frontend origin allowed to talk to this API.
   trustedOrigins: [process.env.FRONTEND_URL ?? "http://localhost:5173"],
